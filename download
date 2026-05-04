@@ -1,0 +1,27 @@
+---
+name: Feature Request
+about: Suggest a new feature or improvement
+title: "[FEAT] "
+labels: enhancement
+assignees: ''
+---
+
+## Summary
+
+A short one-line description of the feature you'd like.
+
+## Problem / Motivation
+
+What problem does this solve? Why would this be useful?
+
+## Proposed solution
+
+Describe how you'd like this feature to work. Be as specific as you can.
+
+## Alternatives considered
+
+Have you thought of other ways to solve this? Why is your proposed solution better?
+
+## Additional context
+
+Mockups, links, references, or any other context that helps explain the idea.
